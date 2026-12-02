@@ -108,6 +108,7 @@ build and the release notes.
 | `tu/0001` (flushes before a render pass chain split across command buffers, UE5 indirect draws) | ✓ | ✓ |
 | `scripts/tu_serialized_retained_nir.py` + `tu/0002` (retained link-time optimization NIR kept serialized, CS2 pipeline pre-warm) | ✓ | ✓ |
 | `tu/0003` (oversized command stream BOs released on reset) | ✓ | ✓ |
+| `tu/0004` (null image descriptors point at a page of zeros instead of address 0, KGSL page fault on Adreno 650) | ✓ | ✓ |
 
 A script whose anchor no longer matches Mesa main exits non-zero and a `.patch` that no longer applies fails
 `git apply`, so upstream drift fails the build instead of shipping a driver without the fix. The `Check`

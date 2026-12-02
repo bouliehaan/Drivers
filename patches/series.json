@@ -203,5 +203,13 @@
       "linux"
     ],
     "summary": "Release a command stream's kept BO on reset when it is far larger than what was recorded, so command buffers an app recycles stop growing toward the largest stream they ever held (Counter-Strike 2 gained about 150 MiB a minute)"
+  },
+  {
+    "file": "tu/0004-tu-null-image-descriptors-zero-page.patch",
+    "targets": [
+      "android",
+      "linux"
+    ],
+    "summary": "Point null image and texel buffer descriptors at a zero-filled page instead of address 0, so a shader that samples an unbound texture no longer page-faults and resets the GPU on KGSL (Adreno 650, Fallout: New Vegas through DXVK)"
   }
 ]
